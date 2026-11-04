@@ -26,7 +26,9 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
     - Backs up all guests to the NAS daily
   - ZimaBoard 2
     - TrueNAS CE
-      - 16GB RAM, boots off a 500GB SSD in a USB enclosure
+      - Intel N150, 16GB RAM, boots off a 500GB SSD in a USB enclosure
+      - 64GB onboard flash unused (unreliable)
+      - Install steps in [nas-install.md](nas-install.md)
       - Pool `tank`: ZFS mirror
         - 2x 8TB HDDs (~7.5TB usable)
         - family, users, photos, documents, backups, media, apps
