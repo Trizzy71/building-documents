@@ -17,19 +17,13 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
 
 ## My Mini-Rack (6in/8u)
 - 6-inch rack design by Mauker (on MakerWorld)
-  - GL.iNet Slate 7
-    - WAN access
-  - T-Mobile 5g Home internet (ew)
-  - 3D-printed patch panel
-    - So it's pretty
   - Beelink S12 Mini
     - Proxmox
-      - CT 1** `docker`: Jellyfin (old Immich still here until I clean it up)
+      - CT 1** `docker`: Jellyfin
       - CT 1** Crafty Controller (Minecraft)
-      - CT 2** Valheim server for friends, has its own Tailscale node
+      - CT 2** Valheim server for friends, has its own Tailscale node for no-ports-open sharing
       - NixOS (VM)
     - Backs up all guests to the NAS daily
-
   - ZimaBoard 2
     - TrueNAS CE
       - 16GB RAM, boots off a 500GB SSD in a USB enclosure
@@ -41,7 +35,7 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
         - Immich
         - Paperless-ngx
         - Tailscale (subnet router)
-        - Excalidraw, IT-Tools
+        - Excalidraw, IT-Tools, BentoPDF
         - Homepage dashboard is next
         - SMB file shares for multiple users
 
@@ -50,6 +44,7 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
     - Router, DNS, only AP
   - External 8TB USB drive
     - Second copy of the NAS data
+  - T-Mobile 5G Home Internet (If only it was failover...)
 
 ## Goals
 - Clean, low-power homelab
