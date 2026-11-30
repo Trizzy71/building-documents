@@ -19,6 +19,7 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
 - 6-inch rack design by Mauker (on MakerWorld)
   - Beelink S12 Mini
     - Proxmox
+      - Inten N100, 16GB RAM
       - CT 1** `docker`: Jellyfin
       - CT 1** Crafty Controller (Minecraft)
       - CT 2** Valheim server for friends, has its own Tailscale node for no-ports-open sharing
