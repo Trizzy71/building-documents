@@ -1,7 +1,7 @@
 # Homelab Goals
 
 ## Objective
-Build a reliable, segmented home server environment for learning systems, networking, and security.
+Building a reliable home server environment for learning systems, networking, and security.
 
 ---
 
@@ -35,9 +35,7 @@ Build a reliable, segmented home server environment for learning systems, networ
 - [x] Immich, Paperless-ngx, Jellyfin
 
 ### Still want
-- [ ] Homepage dashboard
-- [ ] Ad blocking on the gateway
-- [ ] n8n, AlbyHub
+- [x] Ad blocking on the gateway
 - [ ] Offsite backup
 
 ### Networking
@@ -55,7 +53,6 @@ Build a reliable, segmented home server environment for learning systems, networ
 - Least privilege
 - Network segmentation
 - Minimal exposed services (nothing port forwarded, Tailscale only)
-- Encrypted traffic where possible
 
 ---
 
