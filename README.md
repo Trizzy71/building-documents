@@ -11,15 +11,13 @@ Personal documentation of my homelab build and cybersecurity learning.
 - Most of all, knowledge! Progress!!
 
 ## Current Status
-Active
-
-Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets to match the layout I use for client builds, moved Immich and Paperless onto TrueNAS, got rid of Pi-hole, and set up Tailscale. Network details in [network.md](network.md).
+Active. What's done and what's next: [goals.md](goals.md). Network details: [network.md](network.md).
 
 ## My Mini-Rack (6in/8u)
 - 6-inch rack design by Mauker (on MakerWorld)
   - Beelink S12 Mini
     - Proxmox
-      - Inten N100, 16GB RAM
+      - Intel N100, 16GB RAM
       - CT 1** `docker`: Jellyfin
       - CT 1** Crafty Controller (Minecraft)
       - CT 2** Valheim server for friends, has its own Tailscale node for no-ports-open sharing
@@ -49,7 +47,4 @@ Last push was Oct 2026. Renamed the pool `Main` to `tank` and redid the datasets
   - 5G Home Internet (If only it was failover...)
 
 ## Goals
-- Clean, low-power homelab
-  - 2.5 GbE internal networking
-- Segmented layout (still not done)
-- Real offsite backup (working on it)
+A clean, low-power homelab. The full list is in [goals.md](goals.md).
