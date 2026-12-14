@@ -33,13 +33,14 @@ Building a reliable home server environment for learning systems, networking, an
 - [x] Remote access over Tailscale instead of a WireGuard server
 - [x] Proton VPN WireGuard client on UniFi
 - [x] Immich, Paperless-ngx, Jellyfin
+- [x] Ad blocking on the gateway (UDR7)
 
 ### Still want
-- [x] Ad blocking on the gateway
 - [ ] Offsite backup
+- [ ] 2.5 GbE internal networking
 
 ### Networking
-- [ ] VLANs:
+- [ ] VLANs, to get the homelab and game servers off the main LAN:
   - Management
   - Servers
   - Clients

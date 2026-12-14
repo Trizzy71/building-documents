@@ -1,5 +1,5 @@
 # Networking Notes
-Still no VLANs. Everything is on one flat network for now. It's on the list.
+How the network is set up today. It's one flat network, no VLANs yet. Plans and todos are in [goals.md](goals.md).
 
 ## Layout
 - UniFi UDR7 does everything: router, gateway, DHCP, DNS, and it's the only AP
@@ -16,6 +16,7 @@ Still no VLANs. Everything is on one flat network for now. It's on the list.
 
 ## DNS
 - UniFi DNS sent out to CloudFlare `1.1.1.1`, nothing special
+- Ad blocking on the UDR7
 - Tailscale handles my services through MagicDNS and services for each application I serve
 
 ## Remote Access (Tailscale)
@@ -39,9 +40,3 @@ Still no VLANs. Everything is on one flat network for now. It's on the list.
 ## VPN
 - Proton VPN
   - Configured WireGuard client through UniFi Network.
-
-## Todo
-- [ ] VLANs: management, servers, clients, IoT. Get the homelab and game servers off the main LAN
-- [ ] Inter-VLAN firewall rules (default deny)
-- [x] Ad blocking on the UDR7
-- [x] Make sure the NAS has a reservation at .1**
